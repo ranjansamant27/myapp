@@ -1,0 +1,3 @@
+# without this, copy . .  would copy venv folder and pycache into docker image
+venv
+__pycache__
