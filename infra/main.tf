@@ -1,3 +1,12 @@
+terraform {
+  backend "s3" {
+    bucket       = "snapbox-tfstate-ranjan-2026"
+    key          = "infra/terraform.tfstate"
+    region       = "ap-southeast-2"
+    use_lockfile = true
+  }
+}
+
 provider "aws" {
   region = "ap-southeast-2"
 }
